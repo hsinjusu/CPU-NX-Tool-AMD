@@ -1,0 +1,2 @@
+﻿time,expected,result,reason,boot_id,cpu,board,bios
+2026-11-10T05:49:55.278318+00:00,disable,PASS,Kernel reports NX protection missing,a07c2151-8c7e-48ef-948f-3721e029e788,AMD Ryzen 3 PRO 8295GE w/ Radeon 740M Graphics,Pro WS B850M-ACE SE,2503

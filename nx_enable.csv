@@ -1,0 +1,2 @@
+﻿time,expected,result,reason,boot_id,cpu,board,bios
+2026-11-09T17:51:39.968419+00:00,enable,PASS,Kernel reports NX protection active,10c176a6-fff6-4f35-9e0e-ef8d9cd2bc48,AMD Ryzen 3 PRO 8295GE w/ Radeon 740M Graphics,Pro WS B850M-ACE SE,2503

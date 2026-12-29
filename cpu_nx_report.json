@@ -1,0 +1,24 @@
+{
+  "time": "2026-11-09T17:46:32.538776+00:00",
+  "cpu": {
+    "vendor": "AuthenticAMD",
+    "model_name": "AMD Ryzen 3 PRO 8295GE w/ Radeon 740M Graphics",
+    "family": "25",
+    "model": "120",
+    "stepping": "0",
+    "microcode": "0xa70800a",
+    "architecture": "x86_64",
+    "logical_processors": 8,
+    "nx_flag_all_visible_cpus": true,
+    "nx_flag_any_visible_cpu": true,
+    "sockets": "1",
+    "cores_per_socket": "4",
+    "threads_per_core": "2",
+    "cpu_mhz_sample": "4839.723",
+    "kernel": "6.17.0-23-generic",
+    "board_vendor": "ASUSTeK COMPUTER INC.",
+    "board_name": "Pro WS B850M-ACE SE",
+    "bios_version": "2503",
+    "bios_date": "09/18/2026"
+  }
+}
